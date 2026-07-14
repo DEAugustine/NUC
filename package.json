@@ -1,0 +1,42 @@
+{
+  "name": "@deaugustine/nuc",
+  "version": "0.1.0",
+  "description": "A tiny project nucleus file and checker for keeping humans and agents aligned.",
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "nuc": "./bin/nuc.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "project",
+    "context",
+    "agents",
+    "productivity",
+    "markdown"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DEAugustine/NUC.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DEAugustine/NUC/issues"
+  },
+  "homepage": "https://github.com/DEAugustine/NUC#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
