@@ -18,7 +18,7 @@ The convention should help teams and agents quickly understand what a project is
 
 ## Current Goal
 
-Prepare the first usable version of NUC for GitHub by adding project hygiene files, CI, an example, and a scoped package name.
+Use the published `@deaugustine/nuc` package in real projects and collect feedback on whether the template and checker keep teams aligned without adding process overhead.
 
 ## Success Criteria
 
@@ -28,6 +28,7 @@ Prepare the first usable version of NUC for GitHub by adding project hygiene fil
 - The repository includes tests for the core parser and validator behavior.
 - The repository's own `NUC.md` passes `nuc check`.
 - The repository includes a changelog, contribution guide, GitHub Actions CI, and a filled-out example.
+- The published npm package can be installed and run with `npx @deaugustine/nuc`.
 
 ## Non-Goals
 
@@ -80,3 +81,4 @@ The implementation lives in:
 - 2026-07-14: Started with a Markdown convention and dependency-free CLI rather than a hosted product.
 - 2026-07-14: Chose MIT licensing and clarified that generated `NUC.md` files belong to their projects.
 - 2026-07-14: Scoped the npm package as `@deaugustine/nuc` for future publishing.
+- 2026-07-14: Published `@deaugustine/nuc@0.1.0` to npm.

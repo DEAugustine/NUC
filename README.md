@@ -4,6 +4,8 @@ NUC is a tiny project convention: a `NUC.md` file at the root of a project that 
 
 It keeps humans, admins, developers, and agents aligned on the project's objective, current goal, constraints, and decisions without requiring a larger process or platform.
 
+Package: [@deaugustine/nuc](https://www.npmjs.com/package/@deaugustine/nuc)
+
 ## Why It Exists
 
 Projects drift when context is scattered across tickets, chat threads, old docs, and memory. `NUC.md` gives every contributor one compact place to start.

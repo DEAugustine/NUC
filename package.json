@@ -11,7 +11,7 @@
     "LICENSE"
   ],
   "bin": {
-    "nuc": "./bin/nuc.js"
+    "nuc": "bin/nuc.js"
   },
   "scripts": {
     "test": "node --test"
